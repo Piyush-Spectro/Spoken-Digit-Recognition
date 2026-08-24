@@ -1,0 +1,9 @@
+# Matching PyTorch versions used in the original notebook.
+torch==2.9.0
+torchaudio==2.9.0
+torchvision==0.24.0
+pandas>=2.2,<3
+numpy>=1.26,<3
+scikit-learn>=1.4,<2
+soundfile>=0.12,<1
+tqdm>=4.66,<5
